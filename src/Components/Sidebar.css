@@ -1,0 +1,33 @@
+/* src/components/Sidebar.css */
+.sidebar {
+  width: 200px;
+  height: 100vh;
+  background-color: #222;
+  color: white;
+  padding: 20px;
+  position: fixed;
+}
+
+.sidebar h2 {
+  margin-top: 0;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.sidebar nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+  background-color: #555;
+}
