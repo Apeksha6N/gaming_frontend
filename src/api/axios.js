@@ -2,7 +2,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'http://localhost:8080', // Make sure this is your Spring Boot backend
+  baseURL: 'https://game-backend-8bkn.onrender.com/', // Make sure this is your Spring Boot backend
 });
 
 export default api;
